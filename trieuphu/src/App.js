@@ -16,6 +16,7 @@ const App = () => {
   const [questions, setQuestions] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(false);
+  const [playerName, setPlayerName] = useState('');
 
   useEffect(() => {
     const controller = new AbortController();
@@ -26,7 +27,7 @@ const App = () => {
         setLoading(false);
       })
       .catch((err) => {
-        if (axios.isCancel(err)) return; 
+        if (axios.isCancel(err)) return;
         setError(true);
         setLoading(false);
       });
@@ -37,8 +38,14 @@ const App = () => {
     <div data-build={BUILD_TAG}>
       <Routes>
         <Route path="/" element={<Layout loading={loading} error={error} />}>
-          <Route index element={<Home />} />
-          <Route path="play" element={<Play />} />
+          <Route
+            index
+            element={<Home playerName={playerName} setPlayerName={setPlayerName} />}
+          />
+          <Route
+            path="play"
+            element={<Play questions={questions} playerName={playerName} />}
+          />
           <Route path="result" element={<Result />} />
           <Route path="history" element={<History />} />
           <Route path="questions" element={<QuestionBank questions={questions} />} />

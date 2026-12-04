@@ -10,3 +10,24 @@ th { background: #e8ebf3; }
 .options { list-style: none; padding: 0; }
 .options li { padding: 8px 12px; margin-bottom: 6px; border: 1px solid #ccc; border-radius: 6px; background: #fff; }
 .options li.correct { background: #4caf50; color: #fff; }
+.start-form { display: flex; gap: 12px; align-items: center; margin-top: 16px; }
+.start-form input { padding: 6px 10px; }
+button { padding: 8px 16px; cursor: pointer; }
+button:disabled { cursor: not-allowed; opacity: 0.6; }
+
+.play { display: flex; gap: 24px; align-items: flex-start; }
+.play-main { flex: 1; }
+.timer { font-size: 20px; font-weight: bold; }
+.timer.danger { color: red; }
+.question-card { background: #fff; padding: 16px; border-radius: 8px; }
+.question-no { color: #666; margin: 0 0 8px; }
+.answer-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
+.answer-btn { padding: 14px; text-align: left; border: 1px solid #1e2a4a; border-radius: 8px; background: #fff; }
+.answer-btn.selected { background: orange; }
+.answer-btn.correct { background: #4caf50; color: #fff; }
+.answer-btn.wrong { background: #e53935; color: #fff; }
+
+.ladder { list-style: none; margin: 0; padding: 0; width: 220px; background: #fff; border-radius: 8px; }
+.ladder li { padding: 6px 12px; border-bottom: 1px solid #eee; }
+.ladder li.milestone { font-weight: bold; }
+.ladder li.current { background: gold; }

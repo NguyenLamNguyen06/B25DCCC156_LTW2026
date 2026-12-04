@@ -1,0 +1,11 @@
+.container { max-width: 800px; margin: 30px auto; font-family: Arial, sans-serif; }
+.form { display: flex; gap: 8px; margin-bottom: 8px; }
+.form input { flex: 1; padding: 8px; }
+button { padding: 8px 14px; cursor: pointer; }
+.filters { display: flex; gap: 8px; margin: 12px 0; }
+.filters .active { background: #2563eb; color: #fff; }
+.error { color: #dc2626; }
+.stats { font-weight: bold; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+.delete { background: #dc2626; color: #fff; border: none; }

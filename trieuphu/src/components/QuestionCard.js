@@ -1,6 +1,6 @@
 import AnswerButton from './AnswerButton';
 
-const QuestionCard = ({ number, total, question, status, selected, onSelect }) => {
+const QuestionCard = ({ number, total, question, status, selected, hiddenIdx, onSelect }) => {
   const getState = (i) => {
     if (status === 'locked' && i === selected) return 'selected';
     if (status === 'revealed') {
@@ -24,6 +24,7 @@ const QuestionCard = ({ number, total, question, status, selected, onSelect }) =
             text={option}
             state={getState(i)}
             disabled={status !== 'answering'}
+            isHidden={hiddenIdx.includes(i)}
             onClick={onSelect}
           />
         ))}
